@@ -1,0 +1,14 @@
+model,f1,correct,attempted
+Gemini 2.5 Pro,55.6,55.3,98.9
+GPT 5,52.3,50.9,94.6
+o3,51.9,51.6,99.3
+GPT 4.1,39.9,39.8,99.3
+GPT 4o,34.9,34.4,97.0
+DeepSeek R1 (0528),33.3,32.7,96.4
+Claude Opus 4,28.3,19.2,35.5
+Gemini 2.5 Flash,28.2,27.8,96.9
+GPT 5 Mini,24.6,17.3,40.4
+o4-mini,23.4,23.0,96.5
+Claude Sonnet 4,18.7,12.5,33.9
+GPT 5 Nano,14.4,10.2,42.2
+Gemini 2.5 Flash Lite,11.1,10.2,84.0

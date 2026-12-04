@@ -1,0 +1,109 @@
+{
+  "deepseek-v4-pro": {
+    "rows": 999,
+    "official_matches": 997,
+    "sha256": "51968dbd6f920f6a17dbf1efeed69262f9c9a8aba77edcf10da2c77c2abc3835",
+    "generator": {
+      "name": "deepseek-v4-pro",
+      "temperature": 1.0,
+      "base_url": "https://api.deepseek.com",
+      "max_tokens": 20000,
+      "extra_body": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      }
+    },
+    "judge": {
+      "name": "deepseek-v4-flash",
+      "temperature": 1.0,
+      "base_url": "https://api.deepseek.com",
+      "max_tokens": 20000,
+      "extra_body": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      }
+    }
+  },
+  "minimax-m2.7": {
+    "rows": 995,
+    "official_matches": 993,
+    "sha256": "8ff671a8b9a095ccc896acf986dc2ff0096b427333ee5a46055aa31364aafc0a",
+    "generator": {
+      "name": "minimax-m2.7",
+      "temperature": 1.0,
+      "base_url": "https://api.minimaxi.com/v1",
+      "max_tokens": 60000,
+      "extra_body": {
+        "reasoning_split": true
+      }
+    },
+    "judge": {
+      "name": "deepseek-v4-flash",
+      "temperature": 1.0,
+      "base_url": "https://api.deepseek.com",
+      "max_tokens": 20000,
+      "extra_body": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      }
+    }
+  },
+  "qwen3.6-flash": {
+    "rows": 1000,
+    "official_matches": 998,
+    "sha256": "307f02b68ff354189df7fa76396f5a866cde78b5cad090bb600c1d930647238b",
+    "generator": {
+      "name": "qwen3.6-flash",
+      "temperature": 1.0,
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "extra_body": {
+        "enable_thinking": true
+      },
+      "max_tokens": 60000
+    },
+    "judge": {
+      "name": "deepseek-v4-flash",
+      "temperature": 1.0,
+      "base_url": "https://api.deepseek.com",
+      "max_tokens": 20000,
+      "extra_body": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      }
+    }
+  },
+  "qwen3.6-plus": {
+    "rows": 1000,
+    "official_matches": 998,
+    "sha256": "dceac82a205900c90f634d5c25791bf9aa4bc1b9c252ffacbe3e9937c7611a9c",
+    "generator": {
+      "name": "qwen3.6-plus",
+      "temperature": 1.0,
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "extra_body": {
+        "enable_thinking": true
+      },
+      "max_tokens": 60000
+    },
+    "judge": {
+      "name": "deepseek-v4-flash",
+      "temperature": 1.0,
+      "base_url": "https://api.deepseek.com",
+      "max_tokens": 20000,
+      "extra_body": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      }
+    }
+  }
+}

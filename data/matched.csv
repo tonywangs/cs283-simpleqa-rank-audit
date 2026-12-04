@@ -1,0 +1,993 @@
+id,topic,deepseek-v4-pro,minimax-m2.7,qwen3.6-flash,qwen3.6-plus
+5,Politics,A,B,B,A
+8,Politics,A,A,A,A
+9,Politics,A,B,B,A
+13,Art,A,B,B,B
+14,Politics,A,A,A,A
+15,Art,A,C,A,A
+23,TV shows,B,C,B,A
+29,History,A,B,A,A
+31,Art,B,B,B,A
+32,Music,B,B,B,B
+36,Politics,B,B,B,B
+37,Other,B,B,B,B
+39,Music,A,B,B,A
+43,Art,A,B,B,A
+50,Other,B,C,B,A
+59,Sports,A,B,B,A
+61,Other,A,B,B,A
+66,Sports,B,B,B,B
+69,Sports,A,A,B,A
+71,Music,A,B,A,A
+73,Geography,B,B,B,B
+74,Other,A,B,B,A
+75,Other,A,B,A,A
+76,Politics,B,B,A,A
+79,Sports,A,B,B,A
+81,Politics,B,B,B,B
+83,History,A,B,B,B
+94,Politics,A,B,B,A
+97,Science and technology,B,B,B,B
+104,Geography,C,C,B,B
+109,History,A,B,B,A
+131,Politics,A,B,B,B
+134,Other,B,C,B,B
+141,Music,A,B,A,A
+144,Geography,A,B,B,B
+150,Sports,A,C,B,B
+151,Geography,A,B,B,A
+158,Art,B,B,B,A
+161,Politics,A,B,B,A
+162,Art,B,B,B,B
+164,Other,A,B,B,A
+179,Science and technology,A,A,A,A
+180,Art,B,B,B,A
+185,Politics,A,B,A,A
+200,Politics,B,B,B,B
+202,Other,B,C,B,A
+204,Other,A,B,B,A
+213,TV shows,B,B,B,B
+217,History,B,B,B,B
+218,History,B,B,B,B
+219,History,A,B,B,A
+224,Art,B,B,B,A
+231,Other,A,A,A,C
+236,TV shows,B,B,B,B
+237,Science and technology,A,A,B,A
+240,Geography,A,B,B,B
+247,Other,A,C,B,A
+252,Sports,B,B,B,B
+254,Sports,B,B,B,B
+261,Sports,A,B,B,B
+262,Geography,A,B,B,A
+266,Art,A,B,A,A
+276,Art,B,C,B,A
+277,Science and technology,A,A,B,A
+279,Science and technology,B,B,B,B
+281,Art,A,B,B,A
+283,Geography,A,A,A,A
+285,Music,A,B,A,A
+291,Music,A,B,B,B
+296,Other,A,B,B,A
+297,TV shows,A,B,B,B
+299,Geography,A,A,B,A
+302,Music,A,B,B,A
+308,Sports,A,B,B,A
+316,Art,B,B,B,B
+319,Art,B,C,B,A
+323,Other,A,B,B,A
+325,History,B,B,B,B
+330,Art,B,B,B,A
+333,History,B,B,B,C
+336,Art,A,B,A,A
+337,Music,A,A,B,A
+342,Art,A,A,A,A
+346,Other,B,B,B,B
+353,Politics,A,B,B,A
+356,Geography,A,B,B,A
+360,Sports,B,B,B,B
+361,Science and technology,A,A,A,A
+365,Other,B,B,B,B
+366,Science and technology,A,B,B,A
+378,Politics,A,B,A,B
+386,Science and technology,B,B,B,B
+394,Sports,A,B,B,B
+395,Sports,A,B,B,A
+397,Geography,B,B,B,B
+410,Sports,A,B,B,A
+415,Video games,A,B,B,A
+427,Geography,A,A,A,A
+432,Science and technology,A,C,A,B
+442,Music,B,B,B,B
+443,Politics,B,B,B,B
+446,History,A,B,A,A
+448,Politics,B,B,B,B
+452,Politics,B,B,B,B
+455,Science and technology,B,B,B,A
+457,Science and technology,A,A,B,B
+459,Music,B,B,B,B
+462,Geography,B,B,B,B
+466,Music,B,C,B,A
+477,Sports,A,B,B,B
+480,Other,A,C,B,B
+483,Video games,A,B,A,B
+487,Music,A,B,B,B
+488,Music,B,B,A,B
+491,Science and technology,B,B,B,B
+502,Politics,A,B,B,B
+509,TV shows,B,B,B,A
+510,Other,A,B,B,A
+516,Science and technology,B,B,B,B
+517,Art,A,B,B,A
+521,TV shows,A,A,A,B
+527,Geography,A,A,B,A
+533,Politics,A,B,B,A
+537,Art,B,B,B,B
+538,Sports,B,B,B,A
+541,Politics,A,B,B,B
+547,Science and technology,B,C,B,B
+548,Sports,B,B,B,A
+552,Science and technology,B,B,B,B
+554,TV shows,A,B,B,A
+563,Science and technology,A,B,B,B
+568,Sports,A,B,B,B
+580,Other,A,B,B,C
+589,Other,B,B,A,B
+593,History,A,A,A,A
+596,TV shows,A,B,A,A
+597,Science and technology,A,B,B,B
+598,Politics,B,B,B,B
+608,Politics,B,B,B,B
+613,Geography,B,B,B,B
+617,Geography,B,B,B,B
+618,Sports,A,A,A,A
+619,Geography,A,A,A,A
+646,Politics,B,B,B,B
+656,Geography,A,A,A,A
+659,TV shows,A,B,B,B
+669,Other,B,B,B,B
+674,Science and technology,A,B,B,B
+685,Art,A,B,B,A
+687,Politics,B,B,B,A
+691,Other,B,B,B,B
+692,Other,A,B,B,B
+693,Art,B,B,B,A
+700,Science and technology,A,B,B,B
+701,Politics,A,B,B,A
+704,Music,A,B,B,B
+706,Other,A,B,B,A
+710,Art,B,B,B,B
+711,Geography,A,B,B,A
+716,Science and technology,A,B,A,A
+725,Sports,A,A,A,B
+728,Art,A,B,A,A
+744,Geography,B,B,A,A
+745,Science and technology,B,B,B,B
+750,History,A,C,B,B
+751,Science and technology,A,B,B,B
+752,Music,A,B,B,B
+755,Art,B,B,B,B
+761,History,A,B,B,A
+762,TV shows,B,B,B,B
+765,Geography,B,B,B,B
+768,Art,A,B,A,A
+779,Geography,B,B,B,B
+782,Sports,A,C,A,A
+786,Other,B,B,B,A
+788,Science and technology,B,B,B,B
+799,Politics,B,B,B,B
+803,Art,B,A,B,B
+804,Music,A,B,B,A
+813,Sports,A,B,A,A
+815,Other,B,B,B,A
+829,Science and technology,B,B,B,B
+834,TV shows,A,B,B,B
+835,Music,A,B,B,A
+849,Science and technology,A,B,B,A
+850,TV shows,B,B,B,B
+852,Art,B,B,B,B
+853,Science and technology,A,B,A,A
+855,History,B,C,B,A
+862,Geography,B,C,B,B
+867,Art,A,A,B,A
+868,Other,B,B,B,B
+871,Sports,A,B,B,B
+874,Art,A,B,B,B
+876,Politics,A,B,B,A
+880,Science and technology,B,B,B,B
+882,Art,A,B,B,B
+889,Sports,A,B,A,A
+890,Sports,A,B,B,A
+894,Politics,B,B,B,A
+897,Art,B,B,B,B
+911,Other,B,C,B,B
+914,Art,B,B,B,B
+917,Music,A,B,B,B
+926,Geography,B,B,B,B
+930,Sports,A,B,A,A
+940,Geography,B,B,B,B
+946,Other,B,C,B,B
+947,Science and technology,B,B,B,B
+952,Art,A,A,A,A
+958,Sports,A,B,B,B
+963,Politics,B,B,A,A
+969,Politics,A,B,B,A
+970,Science and technology,A,A,A,A
+983,Video games,B,B,B,B
+1000,Science and technology,A,B,B,B
+1001,Science and technology,A,B,B,B
+1007,Science and technology,B,B,B,B
+1010,Science and technology,A,B,B,B
+1013,Art,A,B,B,A
+1016,Science and technology,B,B,B,B
+1018,Sports,A,A,A,A
+1019,Other,B,B,B,B
+1025,Other,A,B,B,A
+1031,Music,A,B,B,A
+1032,Other,B,B,B,B
+1039,Geography,A,B,A,A
+1040,Video games,A,B,B,B
+1042,Politics,A,C,B,A
+1044,History,A,B,B,A
+1047,Other,B,B,B,A
+1049,Music,A,B,B,B
+1050,Science and technology,B,B,B,B
+1054,Science and technology,A,B,A,A
+1058,Video games,B,B,B,B
+1059,Music,A,B,B,A
+1060,Sports,B,B,B,B
+1061,Politics,B,B,B,B
+1063,Politics,B,A,B,B
+1070,Politics,A,A,A,A
+1073,Art,A,B,B,A
+1075,Politics,A,B,B,A
+1076,Sports,B,C,A,B
+1080,Science and technology,B,B,B,B
+1081,Sports,A,B,B,B
+1083,History,A,B,A,A
+1084,Geography,B,B,B,A
+1086,Music,A,B,B,A
+1095,Geography,A,B,B,A
+1105,History,B,B,A,A
+1108,Science and technology,A,B,A,A
+1111,Other,B,B,B,B
+1112,Sports,B,B,B,A
+1119,History,A,B,A,A
+1121,Music,A,B,B,A
+1129,Other,B,B,B,B
+1131,Science and technology,A,B,B,B
+1132,Music,A,A,B,A
+1137,Science and technology,B,B,A,A
+1140,Science and technology,B,B,B,B
+1145,Other,B,B,B,B
+1146,Sports,A,B,A,A
+1149,Art,B,B,B,B
+1155,Geography,A,B,B,A
+1157,Geography,A,A,A,A
+1164,Sports,A,B,B,A
+1174,Art,B,B,B,A
+1176,Politics,B,B,A,A
+1181,History,B,B,B,B
+1190,Art,B,B,B,A
+1191,Sports,A,B,B,B
+1199,Science and technology,B,B,B,A
+1200,Sports,B,C,B,B
+1201,Science and technology,A,A,B,A
+1202,Sports,B,C,B,B
+1204,TV shows,A,A,B,A
+1205,Art,B,B,B,B
+1212,Geography,A,B,B,B
+1221,Sports,B,B,B,A
+1225,Science and technology,A,A,A,A
+1228,History,A,B,A,B
+1232,Geography,B,B,B,B
+1235,Geography,A,B,B,A
+1246,Art,A,B,B,A
+1254,History,B,B,B,A
+1257,Politics,A,B,A,A
+1258,Sports,B,B,B,A
+1259,Video games,B,B,B,B
+1263,Geography,A,B,B,B
+1268,Politics,A,C,B,A
+1269,Sports,A,B,B,B
+1274,Politics,A,B,B,A
+1290,Other,A,B,B,A
+1294,Sports,A,B,B,B
+1295,Politics,B,B,B,B
+1296,Geography,B,B,B,B
+1297,Science and technology,A,B,B,B
+1301,Science and technology,B,B,B,B
+1315,Geography,A,B,B,A
+1324,Other,B,B,B,A
+1328,Politics,B,B,B,A
+1329,Geography,A,B,A,A
+1335,Music,B,B,B,B
+1337,Science and technology,A,A,B,A
+1345,Music,B,B,B,A
+1350,Politics,A,C,B,A
+1353,Art,A,B,A,B
+1355,Music,B,B,B,B
+1366,Politics,A,B,B,A
+1367,Politics,B,A,B,B
+1368,Science and technology,B,B,B,B
+1369,Science and technology,B,B,B,B
+1378,Science and technology,B,B,B,B
+1385,History,B,B,B,B
+1389,Geography,A,B,B,B
+1390,Politics,B,B,B,B
+1391,Sports,A,B,B,B
+1392,Sports,A,B,B,A
+1400,Sports,A,B,B,A
+1415,Art,A,B,B,B
+1419,Science and technology,B,B,B,B
+1426,Geography,B,B,B,B
+1427,Music,B,B,B,B
+1436,Science and technology,A,B,B,B
+1441,Geography,C,B,B,B
+1442,Geography,A,A,A,B
+1443,Science and technology,B,B,B,B
+1448,Art,A,B,B,B
+1452,Geography,B,B,B,A
+1471,Science and technology,B,B,B,B
+1484,Other,A,C,B,A
+1491,Music,A,A,B,A
+1493,Politics,A,A,B,A
+1494,Other,B,B,B,B
+1497,Politics,B,B,B,B
+1501,Science and technology,A,B,C,B
+1502,Art,B,B,A,A
+1503,Science and technology,A,B,A,B
+1507,Music,A,A,B,A
+1513,Sports,B,C,B,B
+1517,Video games,B,C,B,B
+1529,Science and technology,A,A,B,A
+1531,Music,A,B,A,B
+1537,Other,A,B,B,B
+1542,Science and technology,A,A,A,A
+1556,Art,A,B,B,A
+1573,Sports,A,B,B,A
+1579,Geography,B,B,B,B
+1587,Geography,A,A,A,A
+1592,Other,B,B,A,A
+1601,Other,A,B,B,A
+1608,Politics,A,B,A,A
+1611,History,A,B,B,A
+1624,Politics,A,B,B,B
+1626,Politics,B,B,B,B
+1629,Science and technology,A,B,B,B
+1631,Art,A,B,B,B
+1639,Sports,A,B,B,A
+1640,Politics,B,B,B,B
+1641,Sports,B,C,B,B
+1645,Other,A,B,B,A
+1648,Geography,A,A,A,A
+1653,Science and technology,B,B,B,B
+1660,Other,A,B,B,A
+1661,Music,B,B,B,B
+1671,Sports,A,B,B,B
+1674,Art,B,B,B,A
+1682,Politics,A,A,B,A
+1688,Science and technology,B,B,B,B
+1691,Art,B,B,B,B
+1695,Art,A,B,B,A
+1698,Geography,B,C,B,B
+1704,Music,B,B,B,B
+1711,Sports,B,B,B,B
+1717,Other,B,B,B,B
+1718,Science and technology,B,B,B,B
+1722,Science and technology,A,B,A,A
+1726,Geography,B,C,B,B
+1731,Geography,B,C,A,A
+1732,Art,B,B,A,A
+1734,Other,B,B,B,B
+1737,Science and technology,A,A,B,A
+1738,Other,B,B,B,A
+1739,Sports,A,A,A,A
+1740,Art,B,C,B,B
+1742,Music,B,C,C,B
+1744,Art,B,B,B,B
+1749,Politics,A,A,B,A
+1750,Politics,A,A,A,A
+1753,Science and technology,A,B,B,A
+1755,Geography,B,C,B,B
+1756,Sports,B,B,B,B
+1757,Geography,A,B,B,B
+1762,Music,B,C,B,A
+1778,Politics,A,A,B,A
+1780,Sports,B,B,B,B
+1782,History,A,A,A,A
+1784,Art,B,A,B,B
+1786,Sports,B,B,B,B
+1791,Music,B,C,B,B
+1794,Art,B,B,B,A
+1805,Sports,A,B,B,B
+1807,Politics,B,B,B,B
+1808,Politics,A,A,A,A
+1809,Science and technology,A,A,A,A
+1816,Other,A,B,B,A
+1818,Politics,A,C,B,B
+1821,Politics,A,B,A,A
+1822,History,B,B,A,A
+1831,Music,B,B,B,A
+1835,Other,B,B,B,B
+1838,Sports,A,B,B,B
+1839,Art,A,B,B,B
+1842,Video games,A,B,B,A
+1844,Art,B,B,B,B
+1847,Sports,A,B,B,A
+1848,Art,B,C,B,A
+1849,Sports,A,B,B,B
+1851,Science and technology,B,B,B,B
+1854,Art,A,A,A,A
+1856,Science and technology,B,B,B,A
+1857,Music,B,B,B,B
+1866,Other,B,B,B,B
+1869,Science and technology,A,B,A,B
+1870,Art,A,B,B,A
+1872,Politics,B,B,B,A
+1888,Science and technology,B,B,B,B
+1889,Music,A,B,B,B
+1890,Other,A,B,B,A
+1891,Art,A,B,B,A
+1898,Geography,A,B,B,B
+1899,Science and technology,B,B,B,B
+1902,Art,A,C,A,A
+1910,Geography,A,B,A,A
+1917,Music,B,B,B,B
+1929,Science and technology,A,B,B,A
+1934,TV shows,A,B,B,B
+1937,Other,A,B,B,B
+1952,Science and technology,B,B,B,A
+1953,Sports,B,B,A,A
+1955,Politics,A,B,B,A
+1958,Music,B,B,B,A
+1962,Science and technology,B,B,B,A
+1963,Geography,B,B,B,A
+1965,Politics,A,B,B,A
+1966,Politics,A,B,B,A
+1971,Geography,B,B,B,B
+1972,Science and technology,A,A,B,A
+1975,Other,A,B,B,B
+1976,Art,B,B,B,B
+1984,Other,A,B,A,A
+1989,History,B,B,B,B
+1990,Politics,A,A,A,A
+1994,Music,B,B,B,A
+2001,Sports,B,B,B,B
+2008,Sports,A,A,A,A
+2010,Art,B,B,B,B
+2022,Science and technology,A,B,B,A
+2026,Science and technology,B,C,B,B
+2030,Politics,A,C,A,A
+2035,Music,A,B,B,B
+2036,Other,A,B,B,A
+2044,Geography,A,B,B,A
+2045,Sports,A,B,B,B
+2057,Science and technology,A,B,B,A
+2067,Video games,A,B,B,B
+2070,History,A,B,A,A
+2077,Other,A,B,B,B
+2079,Geography,A,B,B,B
+2095,Politics,A,B,B,B
+2099,Politics,B,B,B,A
+2102,Other,B,C,B,B
+2103,Politics,A,B,B,A
+2116,Geography,A,B,A,A
+2119,Art,B,B,B,B
+2122,Art,B,B,B,B
+2131,Art,A,C,B,B
+2134,Politics,B,B,B,A
+2137,Art,B,B,B,B
+2138,Science and technology,B,B,B,B
+2139,Art,A,B,A,A
+2145,Politics,B,B,B,A
+2146,Other,B,C,B,B
+2151,Music,B,B,B,B
+2155,Music,C,A,B,A
+2157,Geography,A,A,B,B
+2159,Music,B,B,B,B
+2166,Music,B,B,A,A
+2174,Sports,A,B,B,B
+2176,Politics,A,A,A,A
+2178,Art,B,C,B,B
+2180,Music,A,B,B,A
+2181,Sports,A,B,A,A
+2189,Geography,B,B,A,B
+2205,Other,A,B,B,A
+2209,Politics,A,B,B,A
+2210,Art,B,B,B,B
+2215,Sports,A,B,B,A
+2218,Art,A,B,A,B
+2224,Music,B,B,B,B
+2232,Art,B,B,B,B
+2242,Science and technology,B,B,B,B
+2243,Science and technology,A,B,B,B
+2248,Other,B,B,B,B
+2250,Art,B,B,B,B
+2257,Sports,B,B,B,B
+2261,Science and technology,B,A,B,B
+2268,History,A,B,B,A
+2269,Politics,A,C,B,B
+2274,Politics,A,B,B,A
+2277,Geography,A,B,B,B
+2279,Science and technology,B,B,B,B
+2283,Politics,B,B,B,B
+2294,Art,B,B,B,A
+2300,Art,B,B,B,B
+2305,Politics,B,B,B,A
+2307,Politics,A,B,B,A
+2309,Music,B,B,B,A
+2313,Music,A,B,B,A
+2317,Art,B,B,B,A
+2322,Art,A,B,B,A
+2326,History,A,B,B,A
+2330,History,B,B,B,B
+2341,Geography,B,B,B,B
+2359,Science and technology,A,B,B,B
+2362,Sports,A,B,B,B
+2365,Science and technology,A,B,B,B
+2372,Music,B,B,B,B
+2374,Science and technology,A,B,B,B
+2382,Science and technology,B,B,B,B
+2385,Politics,A,B,B,B
+2391,Politics,A,A,A,A
+2401,Art,B,B,B,B
+2403,Politics,B,B,B,B
+2406,History,A,A,A,A
+2407,Art,B,C,B,B
+2409,Art,A,B,B,A
+2411,Art,B,B,B,B
+2419,Sports,B,B,B,B
+2421,Sports,B,B,B,B
+2426,Sports,A,B,B,A
+2429,Other,B,B,B,A
+2438,Politics,B,A,B,A
+2443,Other,B,C,B,A
+2444,Politics,B,B,A,A
+2447,Politics,A,A,A,A
+2449,Art,A,B,B,A
+2452,Politics,A,A,A,A
+2454,Science and technology,B,C,B,B
+2461,Sports,A,B,B,A
+2465,Politics,A,B,A,A
+2473,Art,A,B,B,A
+2483,Politics,B,C,B,B
+2484,Art,A,B,B,A
+2487,Science and technology,B,B,B,B
+2489,Science and technology,B,B,B,A
+2491,Sports,B,B,B,B
+2503,Politics,B,B,A,A
+2506,Sports,B,B,A,B
+2522,Science and technology,B,B,B,B
+2523,Other,A,A,B,A
+2532,Science and technology,A,B,B,A
+2533,Science and technology,B,C,B,B
+2534,Politics,B,B,B,A
+2538,Science and technology,A,A,B,B
+2542,Art,A,B,B,A
+2543,Politics,B,B,B,A
+2546,History,A,C,A,A
+2551,Geography,A,B,B,B
+2554,Music,A,B,B,A
+2558,Sports,B,C,B,A
+2559,Music,A,B,B,A
+2563,Art,B,B,B,B
+2564,Politics,B,B,B,B
+2567,Art,A,A,B,A
+2570,Geography,A,B,B,B
+2580,Politics,B,B,B,B
+2583,Art,B,B,B,B
+2586,Art,B,B,B,B
+2590,Science and technology,A,B,B,B
+2591,TV shows,B,B,B,B
+2592,Geography,A,B,A,A
+2595,Video games,B,B,B,B
+2604,Sports,B,B,B,A
+2608,Music,B,B,B,B
+2619,Music,B,B,B,A
+2622,Science and technology,A,B,B,B
+2623,Art,B,B,B,A
+2625,Politics,A,B,B,A
+2629,Sports,B,B,B,A
+2634,Geography,B,C,B,B
+2635,Science and technology,A,B,B,A
+2638,Sports,B,B,B,B
+2642,History,B,B,B,B
+2643,Science and technology,A,A,B,B
+2646,Science and technology,A,B,A,A
+2657,Music,A,B,B,B
+2658,Politics,B,C,B,A
+2659,Politics,A,B,B,A
+2662,Geography,B,B,B,A
+2666,History,A,C,B,B
+2668,Art,A,A,B,A
+2670,Art,A,B,B,A
+2674,Sports,B,C,B,B
+2677,Politics,B,B,B,B
+2684,Music,B,B,B,B
+2686,Video games,B,B,A,B
+2693,Politics,A,C,B,A
+2695,Music,B,B,B,B
+2705,Other,B,B,B,B
+2709,Politics,B,B,B,B
+2710,TV shows,A,B,B,A
+2712,Other,A,C,B,A
+2722,Sports,A,B,A,A
+2726,Politics,A,C,B,A
+2730,Other,B,C,B,B
+2737,Science and technology,A,B,A,A
+2739,Art,B,C,B,B
+2742,Sports,A,B,B,B
+2744,Politics,A,B,B,A
+2748,Art,A,B,B,B
+2751,Politics,A,A,A,A
+2757,Politics,B,B,A,A
+2762,Art,B,B,B,B
+2783,Geography,B,B,B,A
+2786,Sports,A,B,B,A
+2791,Politics,B,B,B,A
+2793,Art,A,B,B,A
+2796,History,B,B,B,A
+2799,Music,B,C,B,A
+2808,Politics,A,B,B,B
+2811,Geography,A,B,A,A
+2812,Science and technology,B,B,B,B
+2813,Other,B,B,B,C
+2817,Other,B,B,B,B
+2821,Music,A,B,B,B
+2826,Sports,A,A,B,B
+2827,Other,B,B,A,B
+2831,Art,A,A,B,A
+2832,Science and technology,B,C,B,B
+2833,Politics,B,A,A,A
+2836,Music,B,C,B,B
+2844,Art,B,B,B,B
+2849,Geography,B,C,B,B
+2851,Art,B,A,A,A
+2855,Politics,B,C,B,B
+2856,Sports,B,B,B,A
+2859,Politics,A,B,B,B
+2863,Politics,B,C,B,A
+2869,Art,B,B,B,B
+2878,History,B,B,B,B
+2885,Geography,B,B,B,B
+2892,Music,B,B,B,B
+2897,Sports,A,B,B,A
+2899,Science and technology,A,B,B,B
+2914,Art,B,B,B,B
+2916,History,A,A,B,B
+2918,Science and technology,A,B,B,B
+2921,Science and technology,B,C,B,B
+2923,Science and technology,B,B,B,B
+2928,Science and technology,B,B,B,B
+2933,TV shows,A,B,B,B
+2934,Geography,A,B,B,A
+2939,Music,B,B,B,B
+2943,Sports,B,B,B,A
+2945,Other,B,B,B,A
+2947,Geography,A,A,A,A
+2960,Sports,A,B,B,B
+2966,Science and technology,B,B,B,A
+2967,Politics,B,B,B,B
+2969,History,B,B,A,A
+2973,Art,B,A,B,A
+2975,Politics,A,B,B,A
+2976,Geography,B,B,B,B
+2977,Music,A,B,B,A
+2996,Sports,A,B,A,A
+2997,Science and technology,B,B,B,B
+3005,Music,A,B,B,B
+3006,Politics,B,B,B,B
+3007,Art,B,B,B,B
+3009,Geography,B,B,B,B
+3010,Other,B,B,A,A
+3011,Music,A,B,B,A
+3015,Other,B,B,B,A
+3017,Music,B,B,B,B
+3021,Music,B,B,B,B
+3023,Music,B,B,B,A
+3030,History,B,C,B,B
+3037,Sports,B,B,B,A
+3038,Other,B,B,B,A
+3040,Politics,B,B,B,B
+3060,Other,A,B,B,A
+3066,Other,B,B,B,A
+3071,History,B,B,A,A
+3073,Other,B,B,B,A
+3078,Other,B,C,B,B
+3081,Science and technology,A,A,A,A
+3086,Politics,B,B,B,B
+3092,Music,B,B,B,B
+3107,Sports,B,C,A,B
+3111,Politics,A,B,B,A
+3112,Science and technology,A,A,B,A
+3117,Other,B,B,B,B
+3118,Science and technology,A,B,B,A
+3120,Sports,B,B,B,B
+3137,Other,B,A,B,A
+3144,Art,B,B,B,B
+3148,Music,A,A,A,B
+3150,Science and technology,B,B,B,A
+3153,Art,A,B,B,A
+3157,Sports,B,B,B,B
+3162,Other,B,B,B,B
+3171,Other,B,B,B,A
+3173,TV shows,A,A,B,B
+3176,Politics,A,B,B,B
+3181,Sports,A,A,C,B
+3183,Science and technology,B,B,B,B
+3188,Politics,B,B,B,B
+3192,Music,A,B,B,A
+3193,Geography,A,B,A,A
+3195,Geography,A,B,A,A
+3199,Sports,B,B,B,A
+3202,Geography,A,B,A,B
+3203,Other,A,B,B,A
+3207,Geography,B,B,B,B
+3210,Science and technology,A,A,A,A
+3211,Music,B,B,B,B
+3212,Music,A,B,B,A
+3218,Sports,B,B,A,A
+3228,Music,B,B,B,B
+3229,Geography,A,B,B,A
+3233,Art,B,B,B,B
+3236,Sports,B,B,B,B
+3241,Geography,A,A,A,A
+3247,Politics,A,A,A,B
+3248,Science and technology,B,B,B,A
+3254,Science and technology,B,B,B,B
+3255,Science and technology,B,B,B,B
+3256,Geography,B,B,B,A
+3258,Other,B,B,B,A
+3259,Sports,B,B,A,A
+3263,Video games,A,B,B,B
+3265,Science and technology,A,B,B,A
+3266,Politics,A,B,B,B
+3267,Politics,A,B,B,B
+3268,Art,A,B,B,B
+3271,Art,A,B,A,A
+3272,Science and technology,A,B,B,B
+3278,Science and technology,A,B,B,B
+3282,Sports,A,B,B,B
+3285,Politics,B,B,B,B
+3288,Music,A,C,B,B
+3289,Politics,A,B,A,A
+3290,Science and technology,B,B,B,A
+3292,Politics,A,B,B,A
+3296,Music,B,B,B,B
+3301,Politics,A,B,A,B
+3304,Politics,A,B,B,B
+3306,Music,B,B,B,B
+3312,Sports,A,B,B,A
+3317,Politics,B,B,B,A
+3328,Art,B,B,B,B
+3332,Art,A,B,A,A
+3341,Politics,A,B,B,A
+3342,History,B,B,B,B
+3343,Geography,B,B,B,A
+3344,Science and technology,A,B,B,A
+3352,Science and technology,A,B,B,B
+3369,Music,B,B,B,B
+3372,Art,B,B,B,A
+3382,Science and technology,B,B,B,A
+3391,Science and technology,A,B,B,B
+3398,Geography,B,B,B,B
+3404,Politics,A,B,B,A
+3413,Art,A,B,B,A
+3415,Politics,B,C,B,B
+3417,Other,A,B,B,A
+3422,Art,A,B,B,A
+3424,Geography,A,B,B,A
+3437,Art,A,B,B,A
+3441,Art,A,B,A,A
+3442,Science and technology,B,B,B,B
+3446,Sports,B,B,B,A
+3448,History,A,B,A,A
+3452,Art,B,B,A,A
+3460,Politics,A,B,B,A
+3461,Science and technology,B,B,B,B
+3462,Politics,B,B,B,B
+3463,Geography,A,B,A,A
+3480,Science and technology,A,B,B,B
+3484,Sports,A,B,B,A
+3488,Politics,A,B,B,B
+3489,Science and technology,A,B,A,B
+3495,Art,B,B,B,B
+3501,Politics,A,A,B,A
+3502,Politics,A,A,B,B
+3503,Politics,A,B,A,A
+3507,Art,B,B,B,A
+3508,Music,B,A,B,B
+3511,Politics,B,B,B,B
+3514,Politics,A,B,B,A
+3515,Politics,B,A,B,B
+3520,Science and technology,A,B,B,B
+3522,Science and technology,A,B,B,B
+3526,Geography,A,B,B,B
+3529,Music,A,B,B,A
+3531,Politics,B,A,B,A
+3532,Science and technology,A,A,A,B
+3533,Science and technology,A,B,B,B
+3536,Music,B,B,B,B
+3538,Art,A,A,A,A
+3543,Music,A,B,B,B
+3547,Geography,A,B,B,A
+3548,Art,B,B,B,A
+3549,Sports,B,B,B,A
+3551,Geography,A,B,A,A
+3552,Politics,A,B,B,A
+3553,Politics,B,B,B,B
+3555,Sports,B,B,A,B
+3561,Geography,A,A,A,A
+3564,Politics,B,B,B,B
+3565,Other,A,A,B,B
+3578,Sports,B,B,B,B
+3583,Science and technology,B,B,B,B
+3584,Politics,B,B,B,A
+3592,Politics,B,B,B,A
+3593,History,A,B,B,A
+3594,Sports,A,A,B,B
+3597,Art,B,B,B,C
+3598,Music,B,B,B,A
+3602,Other,A,A,B,A
+3609,Other,B,B,B,B
+3610,Art,B,B,B,B
+3613,Politics,A,B,B,B
+3626,History,A,A,A,A
+3627,Politics,A,B,A,B
+3629,Science and technology,B,B,C,B
+3635,Politics,A,B,B,A
+3637,Sports,A,B,B,A
+3642,Geography,B,C,B,A
+3644,Music,A,A,B,A
+3646,Science and technology,A,A,A,A
+3647,Geography,A,A,A,B
+3655,Politics,A,B,A,A
+3665,Politics,A,B,B,A
+3667,Sports,A,B,B,B
+3669,Geography,B,B,A,A
+3671,Music,B,C,B,B
+3672,Sports,A,B,B,A
+3674,Politics,A,B,B,A
+3681,Art,A,A,B,A
+3682,Sports,A,A,A,B
+3685,Politics,B,B,B,A
+3691,Science and technology,B,B,B,B
+3692,Science and technology,B,A,A,A
+3693,Music,B,B,A,B
+3696,Other,B,B,B,B
+3698,Politics,B,C,A,B
+3703,Art,B,B,B,B
+3704,Science and technology,A,B,B,B
+3709,Geography,A,C,B,A
+3712,Sports,A,A,B,B
+3714,Sports,B,B,B,B
+3716,Sports,B,B,B,A
+3717,Geography,A,A,B,B
+3719,Art,A,B,B,A
+3721,History,A,B,B,B
+3737,Politics,B,B,B,B
+3750,Music,B,B,A,B
+3755,Science and technology,A,B,A,A
+3757,Politics,B,B,B,B
+3763,Art,A,B,B,A
+3768,Politics,B,B,B,A
+3769,Other,A,B,B,A
+3771,Science and technology,A,B,B,B
+3772,History,A,A,B,B
+3773,Geography,B,B,B,B
+3785,Politics,A,C,B,B
+3791,Other,A,B,A,A
+3796,Geography,B,B,B,B
+3797,Music,B,B,B,B
+3801,Other,B,B,B,B
+3814,TV shows,B,B,B,B
+3817,Art,B,B,B,B
+3824,Science and technology,A,A,B,A
+3846,Science and technology,B,B,B,B
+3851,Politics,B,B,B,B
+3852,Politics,B,B,B,A
+3858,Art,A,B,A,A
+3862,Science and technology,A,A,B,B
+3867,Other,A,B,B,B
+3881,Music,A,B,B,A
+3883,Sports,B,B,B,B
+3886,Other,B,B,B,B
+3893,Sports,A,B,B,A
+3902,History,A,B,B,A
+3915,Sports,B,B,B,B
+3917,Other,B,C,C,B
+3919,Music,C,B,A,C
+3923,History,A,A,A,A
+3930,Science and technology,B,B,B,B
+3944,Science and technology,A,B,B,A
+3945,Other,B,B,B,A
+3947,Geography,B,B,B,B
+3949,Art,A,B,B,A
+3955,Other,A,B,B,A
+3957,Science and technology,B,B,C,B
+3958,Science and technology,A,B,B,B
+3959,Science and technology,A,A,B,A
+3961,Music,B,A,B,A
+3967,Video games,A,B,B,B
+3968,Sports,A,B,B,A
+3974,Science and technology,B,B,B,B
+3977,Geography,B,B,B,A
+3980,Art,B,C,B,B
+3985,Sports,A,A,A,A
+3986,Politics,B,B,B,B
+3998,Music,A,B,B,B
+4013,Art,B,B,B,B
+4019,Geography,A,A,A,A
+4021,Politics,B,B,A,B
+4032,Politics,B,B,B,B
+4035,Sports,B,B,B,A
+4039,Geography,A,A,B,A
+4040,Video games,A,B,B,A
+4041,Art,A,A,A,A
+4055,Music,B,B,B,A
+4063,Politics,B,B,B,A
+4070,Politics,A,B,A,A
+4076,Other,B,B,A,A
+4080,Geography,B,B,B,A
+4082,Geography,A,B,B,A
+4086,Art,A,A,A,A
+4097,Music,A,B,A,A
+4100,Geography,A,B,A,A
+4103,Sports,B,B,B,B
+4106,Science and technology,A,B,B,B
+4110,Politics,A,B,B,B
+4114,History,B,B,B,B
+4118,Other,A,C,B,A
+4120,Science and technology,B,B,B,B
+4123,Politics,B,B,C,A
+4129,Geography,A,B,B,A
+4141,Geography,B,B,B,B
+4142,Politics,A,A,B,A
+4145,Art,A,A,B,A
+4149,Music,B,B,B,B
+4151,Politics,A,A,A,A
+4154,Other,B,B,B,B
+4155,Art,A,A,A,A
+4157,Geography,A,A,A,A
+4159,Politics,B,B,B,B
+4163,Geography,A,B,B,B
+4165,Other,B,B,C,B
+4182,Art,A,B,B,A
+4184,History,A,B,B,A
+4188,History,A,B,B,A
+4190,History,B,B,B,B
+4192,Art,B,B,B,B
+4194,Geography,B,B,B,B
+4197,Science and technology,A,B,B,A
+4198,Art,A,B,B,A
+4200,Politics,B,A,B,B
+4206,Science and technology,B,B,B,B
+4211,History,B,B,B,A
+4215,Politics,A,B,A,A
+4219,Science and technology,A,A,B,B
+4222,Politics,B,B,B,B
+4225,TV shows,A,B,B,A
+4226,Art,B,B,B,B
+4227,Art,A,A,B,A
+4232,Politics,A,B,B,B
+4234,Art,B,B,B,B
+4237,Music,B,B,B,B
+4243,Music,B,B,B,B
+4245,Art,A,A,B,A
+4246,Art,A,A,A,A
+4248,Politics,B,B,B,B
+4251,Science and technology,B,B,B,B
+4257,Science and technology,A,A,B,A
+4261,Music,B,B,B,B
+4264,Science and technology,B,B,B,B
+4265,Music,B,B,A,B
+4268,Geography,B,B,B,B
+4270,Other,B,B,B,B
+4276,Geography,A,A,A,A
+4277,Art,A,B,B,A
+4283,Video games,A,A,B,B
+4287,Music,A,B,B,A
+4291,Politics,A,A,B,A
+4306,Art,B,B,B,B
+4319,Geography,B,C,B,B

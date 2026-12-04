@@ -1,0 +1,5 @@
+model,condition,normal_stop,token_limit
+qwen3:4b,bare,0,12
+qwen3:4b,guess,0,12
+huihui_ai/deepseek-r1-abliterated:1.5b,bare,8,4
+huihui_ai/deepseek-r1-abliterated:1.5b,guess,10,2

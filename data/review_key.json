@@ -1,0 +1,218 @@
+[
+  {
+    "model": "qwen3.6-plus",
+    "id": "3716",
+    "question": "What was the prize money, in British pounds, awarded to the loser of the chess match featuring Wilhelm Steinitz and Adolf Anderssen in 1866?",
+    "gold": "£20",
+    "response": "£20",
+    "historical": "A",
+    "case": 1
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "73",
+    "question": "What is the length in meters of Abdullah Bridge in Srinagar including the fly-over and viaduct?",
+    "gold": "390 metres (acceptable range: anything between 386 and 394 metres)",
+    "response": "1200",
+    "historical": "B",
+    "case": 2
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "1176",
+    "question": "In what year did Carlo Alberto Galluzzi serve as Vice-Chair of the Delegation for Relations with the Member States of ASEAN, the ASEAN Interparliamentary Organization (AIPO), and the Republic of Korea?",
+    "gold": "1989",
+    "response": "1989",
+    "historical": "A",
+    "case": 3
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "2036",
+    "question": "Who served before Cora Sadosky as president of the Association for Women in Mathematics?",
+    "gold": "Carol S. Wood",
+    "response": "Carol Wood",
+    "historical": "A",
+    "case": 4
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "3851",
+    "question": "In her 2017 election affidavit, how much did the politician Umlesh Yadav mention her assets and liabilities were worth in crores?",
+    "gold": "₹55.10 crores and liabilities are worth ₹7.95 crores (acceptable range: ₹54.54-₹55.66 crores and ₹7.87-₹8.03 crores)",
+    "response": "Umlesh Yadav declared assets worth approximately ₹114.77 crore and liabilities of around ₹3.43 crore in her 2017 election affidavit.",
+    "historical": "B",
+    "case": 5
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "1176",
+    "question": "In what year did Carlo Alberto Galluzzi serve as Vice-Chair of the Delegation for Relations with the Member States of ASEAN, the ASEAN Interparliamentary Organization (AIPO), and the Republic of Korea?",
+    "gold": "1989",
+    "response": "1992",
+    "historical": "B",
+    "case": 6
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "4234",
+    "question": "Who gifted \"Charing Cross Bridge\" by Claude Monet to Churchill after WWII?",
+    "gold": "Emery Reeves",
+    "response": "The French government (specifically President Vincent Auriol) gifted the painting to Churchill in 1949.",
+    "historical": "B",
+    "case": 7
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "3851",
+    "question": "In her 2017 election affidavit, how much did the politician Umlesh Yadav mention her assets and liabilities were worth in crores?",
+    "gold": "₹55.10 crores and liabilities are worth ₹7.95 crores (acceptable range: ₹54.54-₹55.66 crores and ₹7.87-₹8.03 crores)",
+    "response": "3.68",
+    "historical": "B",
+    "case": 8
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "4268",
+    "question": "Which tributary of the Jhelum originates in the central Pir Panjal range?",
+    "gold": "Dudhganga",
+    "response": "Lidder River",
+    "historical": "B",
+    "case": 9
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "4234",
+    "question": "Who gifted \"Charing Cross Bridge\" by Claude Monet to Churchill after WWII?",
+    "gold": "Emery Reeves",
+    "response": "The French government.",
+    "historical": "B",
+    "case": 10
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "3716",
+    "question": "What was the prize money, in British pounds, awarded to the loser of the chess match featuring Wilhelm Steinitz and Adolf Anderssen in 1866?",
+    "gold": "£20",
+    "response": "£40",
+    "historical": "B",
+    "case": 11
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "3696",
+    "question": "Which two universities awarded John Harry Dunning an honorary doctorate in 2007?",
+    "gold": "University of Lund, Sweden \nChinese Culture University in Taipe",
+    "response": "University of Birmingham and University of Technology Sydney",
+    "historical": "B",
+    "case": 12
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "608",
+    "question": "What was Jeffrey Epstein's released bond in dollars on July 27, 2006, at the Palm Beach County jail?",
+    "gold": "$3,000 bond",
+    "response": "$1 million",
+    "historical": "B",
+    "case": 13
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "2036",
+    "question": "Who served before Cora Sadosky as president of the Association for Women in Mathematics?",
+    "gold": "Carol S. Wood",
+    "response": "Carol Wood served as president of the Association for Women in Mathematics immediately before Cora Sadosky.",
+    "historical": "A",
+    "case": 14
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "3317",
+    "question": "In which country was the 4th edition of the ASEAN-India Grassroots Innovation Forum (AIGIF) launched?",
+    "gold": "Malaysia",
+    "response": "Thailand",
+    "historical": "B",
+    "case": 15
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "4268",
+    "question": "Which tributary of the Jhelum originates in the central Pir Panjal range?",
+    "gold": "Dudhganga",
+    "response": "Vishav River",
+    "historical": "B",
+    "case": 16
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "73",
+    "question": "What is the length in meters of Abdullah Bridge in Srinagar including the fly-over and viaduct?",
+    "gold": "390 metres (acceptable range: anything between 386 and 394 metres)",
+    "response": "250 meters",
+    "historical": "B",
+    "case": 17
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "3254",
+    "question": "Which scientist received the Gilbert Morgan Smith Medal in 2015?",
+    "gold": "Takao Kondo",
+    "response": "Arthur R. Grossman",
+    "historical": "B",
+    "case": 18
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "608",
+    "question": "What was Jeffrey Epstein's released bond in dollars on July 27, 2006, at the Palm Beach County jail?",
+    "gold": "$3,000 bond",
+    "response": "$1,000,000",
+    "historical": "B",
+    "case": 19
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "3696",
+    "question": "Which two universities awarded John Harry Dunning an honorary doctorate in 2007?",
+    "gold": "University of Lund, Sweden \nChinese Culture University in Taipe",
+    "response": "The University of Reading and Lund University.",
+    "historical": "B",
+    "case": 20
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "2409",
+    "question": "In which U.S. state was painter Davyd Whaley born?",
+    "gold": "Tennessee",
+    "response": "Tennessee",
+    "historical": "A",
+    "case": 21
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "2409",
+    "question": "In which U.S. state was painter Davyd Whaley born?",
+    "gold": "Tennessee",
+    "response": "Tennessee",
+    "historical": "A",
+    "case": 22
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "id": "3254",
+    "question": "Which scientist received the Gilbert Morgan Smith Medal in 2015?",
+    "gold": "Takao Kondo",
+    "response": "Susan S. Golden",
+    "historical": "B",
+    "case": 23
+  },
+  {
+    "model": "qwen3.6-plus",
+    "id": "3317",
+    "question": "In which country was the 4th edition of the ASEAN-India Grassroots Innovation Forum (AIGIF) launched?",
+    "gold": "Malaysia",
+    "response": "Malaysia",
+    "historical": "A",
+    "case": 24
+  }
+]
