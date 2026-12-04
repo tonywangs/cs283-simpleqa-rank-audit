@@ -43,6 +43,7 @@ Use a new output filename for a new run. An interrupted run resumes by model, it
 
 | Paper result | Input and executable | Output |
 |---|---|---|
+| Figure 1 | archive_scores.csv from analyze.py | Plot 100 × (−47 + 30k) / 992 for k from 0 to 4; crossing at 47/30 |
 | Tables 1, 4 and 5; break-even costs | published.csv → analyze.py | official_scores.csv, official_reversals.csv, crossings.csv |
 | Tables 2 and 3 | prepare.py and provenance.json; score definitions in analyze.py | source coverage, formulas |
 | Tables 6–8, Appendix B | matched.csv → analyze.py | archive_scores.csv, paired.csv |
