@@ -2,6 +2,17 @@
 
 This CS 283 project measures the sensitivity of published model comparisons to the scoring rule. It combines a reanalysis of 13 published aggregate rows, 992 question-matched records for four archived generators, an independently recorded two-model prompt pilot, and a secondary AI reading of 24 archived responses.
 
+## Repository structure
+
+| Path | Contents |
+|---|---|
+| `prepare.py`, `make_review.py` | Match official questions to archived runs, regenerate the pilot sample, and rebuild the blinded review set |
+| `pilot.py`, `configs/pilot.json` | Run the optional local generation experiment and inspect its settings |
+| `analyze.py`, `checks.py` | Reproduce the score comparisons and diagnostic tables |
+| `scripts/plot_break_even.py` | Regenerate Figure 1 from the archived scores |
+| `data/`, `results/` | Frozen inputs and generated results |
+| `requirements.txt` | Pinned analysis dependency |
+
 ## Reproduce the results
 
 Use Python 3.11 or 3.12, a CPU and about 150 MB of working memory. The frozen inputs are included. No network or model access is necessary after installing NumPy. From the repository root:
@@ -11,8 +22,9 @@ Use Python 3.11 or 3.12, a CPU and about 150 MB of working memory. The frozen in
     pip install -r requirements.txt
     python analyze.py
     python checks.py
+    python scripts/plot_break_even.py
 
-The scripts overwrite derived CSVs in results/ and finish in seconds on an Apple M2 Pro. All core inputs and results together use less than 1 MB. Study-level facts never depend on rerunning a stochastic hosted generator.
+The scripts overwrite derived CSVs in results/ and finish in seconds on an Apple M2 Pro. All core inputs and results together use less than 1 MB. Study-level facts never depend on rerunning a stochastic hosted generator. Inspect `results/official_reversals.csv` for 4, 16, and 30 strict reversals under accuracy, U1, and U9. Open `results/figure1.svg` in a browser for the MiniMax–Qwen Flash break-even plot (1.57). The SVG uses the same data and axes as the paper figure.
 
 ## Inputs and provenance
 
@@ -30,25 +42,27 @@ The scripts overwrite derived CSVs in results/ and finish in seconds on an Apple
     python make_review.py upstream
     python analyze.py
     python checks.py
+    python scripts/plot_break_even.py
 
-prepare.py checks the official CSV SHA-256 and rejects duplicated keys and unknown grades. The matched file uses shared official IDs in numeric order. The metadata records exact SHA-256 digests for all four archives; compare them against the version-controlled copy. make_review.py shuffles records with seed 283, displays the unlabelled review set and reconstructs its key.
+`prepare.py` checks the official CSV digest and all four archived file digests against the pinned values, rejects duplicate pairs and unknown grades, and rebuilds the 12-question sample using `configs/pilot.json`. The matched file uses shared official IDs in numeric order. `make_review.py` shuffles records with seed 283, displays the unlabelled review set, and reconstructs its key. After reconstruction, `git diff --exit-code -- data results` checks for drift against the frozen files.
 
 To repeat local generation on hardware with Ollama, install the model tags in pilot.py and compare their digests with the frozen outputs before starting. Expect several minutes on Apple Silicon and several GB of model storage. Start Ollama locally, then run:
 
     python pilot.py --port 11434 --out pilot_replication.jsonl
 
-Use a new output filename for a new run. An interrupted run resumes by model, item and condition. Temperature zero, seed 283, 4,096 context, 512 generated tokens; Qwen think=false and the DeepSeek derivative uses its default. Different builds, quantizations and hardware can change answers. An answer that hits the ceiling remains incomplete. This repository never sends calls to hosted models.
+Use a new output filename for a new run. An interrupted run resumes by model, item and condition when the model digests and Ollama version match. The paper’s frozen output file is protected against reruns. Temperature zero, seed 283, 4,096 context, 512 generated tokens; Qwen think=false and the DeepSeek derivative uses its default. Different builds, quantizations and hardware can change answers. An answer that hits the ceiling remains incomplete. This repository never sends calls to hosted models.
 
 ## Map from the paper to the files
 
 | Paper result | Input and executable | Output |
 |---|---|---|
-| Figure 1 | archive_scores.csv from analyze.py | Plot 100 × (−47 + 30k) / 992 for k from 0 to 4; crossing at 47/30 |
+| Figure 1 | archive_scores.csv → scripts/plot_break_even.py | figure1.svg, using 100 × (−47 + 30k) / 992 |
 | Tables 1, 4 and 5; break-even costs | published.csv → analyze.py | official_scores.csv, official_reversals.csv, crossings.csv |
 | Tables 2 and 3 | prepare.py and provenance.json; score definitions in analyze.py | source coverage, formulas |
 | Tables 6–8, Appendix B | matched.csv → analyze.py | archive_scores.csv, paired.csv |
 | Table 9, discordant questions, missing-item bound | analyze.py and checks.py | paired.csv, topic_deletions.csv, overlaps.csv; omission bound = 8 × maximum per-item difference |
 | Table 10, Appendix C, second reading | pilot.py, make_review.py and checks.py | completion.csv, review.csv, raw frozen records |
-| Reporting card, document comparison and decision memo | application of reported results and cited public reports | no additional model estimates |
+| Table 11 and Appendix A | Proposed reporting card and decision memo, based on this audit | Qualitative synthesis |
+| Section 5.1 public reporting comparison | [Gemini 3 launch](https://blog.google/products/gemini/gemini-3/), [OpenAI on original SimpleQA](https://openai.com/index/why-language-models-hallucinate/), [Haas et al., Table 7](https://arxiv.org/html/2509.07968v2), and [Epoch AI methodology and changelog](https://epoch.ai/benchmarks/simple-qa-verified) | Document comparison and illustrative arithmetic from reported rates |
 
 Question resampling uses NumPy seed 283, 10,000 replicates, the same sampled question indices for all models, and percentile pointwise intervals. There is no familywise correction. Utility is per hundred questions and may be negative. Topic-deletion ranges are diagnostics, not intervals. A released grade is an automated judgment. Historical prompt and parser revisions, rerun variance, deployment loss, model contamination and human accuracy remain unverified.

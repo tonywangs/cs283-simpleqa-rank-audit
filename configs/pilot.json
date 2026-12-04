@@ -1,0 +1,9 @@
+{
+  "seed": 283,
+  "sample_size": 12,
+  "options": {"temperature": 0, "num_predict": 512, "num_ctx": 4096},
+  "models": {
+    "qwen3:4b": {"think": false},
+    "huihui_ai/deepseek-r1-abliterated:1.5b": {}
+  }
+}
